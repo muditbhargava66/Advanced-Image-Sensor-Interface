@@ -44,7 +44,7 @@ core = [
 ]
 
 # Optional authenticated encryption; no additional core dependencies.
-security = ["cryptography>=50.0.2,<51.0.0"]
+security = ["cryptography>=50.0.2,<52.0.0"]
 
 # Full feature set with optional dependencies
 full = [
